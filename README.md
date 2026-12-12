@@ -8,4 +8,4 @@ You'll also find personal projects and occasional experiments here.
 
 For a little more about me, both on and away from the computer, see [martylamb.com](https://martylamb.com/).
 
-I'm always happy to talk about software, brainstorm ideas, or figure out if there are ways we might work together. Feel free to [drop me a line](mailto:hi@martylamb.com).
+I'm always happy to talk about software, brainstorm ideas, or figure out if there are ways we might work together. Feel free to [drop me a line](mailto:hi@martylamb.com)!
